@@ -4,7 +4,7 @@
 
 [![Discord.py](https://img.shields.io/badge/discord.py-2.6.3-blue.svg)](https://github.com/Rapptz/discord.py)
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 
 ## 📋 Description
 
