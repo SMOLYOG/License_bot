@@ -1,0 +1,27 @@
+[project]
+name = "discord-license-bot"
+version = "1.0.0"
+description = "Professional Discord License Management System"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+license = {text = "MIT"}
+dependencies = [
+    "discord.py>=2.6.3",
+    "aiofiles>=24.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/discord-license-bot"
+Repository = "https://github.com/yourusername/discord-license-bot"
+Issues = "https://github.com/yourusername/discord-license-bot/issues"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["discord_license_bot"]
